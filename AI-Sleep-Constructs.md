@@ -12,6 +12,4 @@ _A framework for chronological intelligence in stateful AI systems._
 
 **Reference DOI:** [10.5281/zenodo.17547016](https://doi.org/10.5281/zenodo.17547016)
 
-**Maintainer:** Electric Wolfe Marshmallow Hypertext™, Antiparty, Inc.
-
 ![alt](https://antiparty.co/wp-content/uploads/2025/11/aisleep-gitsocial.png)
